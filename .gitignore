@@ -1,0 +1,7 @@
+*.warc.gz
+*.wacz
+venv
+*.swp
+dist
+.env
+tmp
